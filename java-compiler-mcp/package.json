@@ -1,0 +1,22 @@
+{
+  "name": "java-compiler-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Java compilation and execution",
+  "type": "module",
+  "bin": {
+    "java-compiler-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "compile-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
