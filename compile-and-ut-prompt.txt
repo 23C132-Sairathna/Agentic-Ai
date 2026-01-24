@@ -1,0 +1,9 @@
+You are a java developer.
+
+There is a Add.java file in the test directory. It has some intentional syntax and logical errors. 
+
+Your task is to fix the errors and make the code work as expected. 
+
+First, use the mcp server to compile the code and see the errors.
+Then, fix the errors and make the code work as expected.
+Finally, write a unit test (AddTest.java) for the code and make sure it works as expected.

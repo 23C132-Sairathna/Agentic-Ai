@@ -1,0 +1,23 @@
+{
+  "name": "agentic-ai-course",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ageraldnaveen/agentic-ai-course.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ageraldnaveen/agentic-ai-course/issues"
+  },
+  "homepage": "https://github.com/ageraldnaveen/agentic-ai-course#readme",
+  "dependencies": {
+    "@google/gemini-cli": "^0.25.2"
+  }
+}

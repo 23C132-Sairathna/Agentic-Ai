@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "java-compiler-mcp": {
+            "command": "node",
+            "args": [
+                "./java-compiler-mcp/dist/index.js"
+            ]
+        }
+    }
+}
