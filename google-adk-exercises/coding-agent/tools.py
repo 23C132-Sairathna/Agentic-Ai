@@ -45,7 +45,7 @@ def list_directory_tool(path: str) -> str:
         return f"Error listing directory: {e}"
 
 # MCP Integration
-MCP_SERVER_SCRIPT = "/Users/naveen/github-public/agentic-ai-course/java-compiler-mcp/dist/index.js"
+MCP_SERVER_SCRIPT = "../../java-compiler-mcp/dist/index.js"
 
 class McpClient:
     def __init__(self):
