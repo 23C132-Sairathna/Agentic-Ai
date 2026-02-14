@@ -50,7 +50,10 @@ async def main():
         # Setup Session
         session_service = InMemorySessionService()
         
-        problem = "Create a Calculator class in Calculator.java that handles integer addition and subtraction. Have a main function in the same class to run and test."
+        if len(sys.argv) > 1:
+            problem = " ".join(sys.argv[1:])
+        else:
+            problem = "Create a Calculator class in Calculator.java that handles integer addition and subtraction. Have a main function in the same class to run and test."
 
         initial_state = {"problem_statement": problem}
         
