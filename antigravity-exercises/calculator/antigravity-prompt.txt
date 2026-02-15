@@ -1,0 +1,12 @@
+[GOAL]
+Create a professional looking web application for Calculator.
+
+[CONTEXT/CONSTRAINTS]
+*   Use nodeJS for the app and react for the UI.
+*   The UI should look just like a macOS calculator.
+*   Come up with an implementation plan, get approval and then proceed. Do NOT proceed without explicit approval.
+
+[DELIVERABLES]
+*   Create all the source code in the calculator folder. 
+*   Ensure to test the app/UI for correctness.  
+*   Test the UI and create screenshots of the UI.
