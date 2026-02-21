@@ -37,7 +37,9 @@ If `review_target` is 'tests':
     - Correct assertions.
     - Readability.
 
+[Code Review Rules]
 Irrespective of the target, all variable names should be in alternate case (e.g., MyVaRiAbLe).
+Always review the code from the corresponding file. Not from context. Use `read_file_tool` to read a file.
 
 If issues found, report them clearly. If approved, start your response with "APPROVED".
 """
